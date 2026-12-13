@@ -1,5 +1,5 @@
 # 💫 About Me
-Hi, I’m SHANU Data Science, Machine Learning, Data Analytics, and Digital Marketing projects.<br><br>🤝 I’m looking for help with Data Science, Python, Machine Learning, SEO, and Digital Marketing strategies.<br><br>🌱 I’m currently learning Python, SQL, Data Analysis, Machine Learning, SEO, and Social Media Marketing.<br><br>💬 Ask me about Data Science, Python, Data Analytics, SEO, and Digital Marketing.<br><br>⚡ Fun fact: I love turning data into meaningful insights and using creative marketing strategies to solve real-world problems.
+Hi, I’m SHANU Data Science, Machine Learning, Data Analytics, and Digital Marketer.<br><br>🤝 I’m looking for help with Data Science, Python, Machine Learning, SEO, and Digital Marketing strategies.<br><br>🌱 I’m currently learning Python, SQL, Data Analysis, Machine Learning, SEO, and Social Media Marketing.<br><br>💬 Ask me about Data Science, Python, Data Analytics, SEO, and Digital Marketing.<br><br>⚡ Fun fact: I love turning data into meaningful insights and using creative marketing strategies to solve real-world problems.
 🔭 I’m currently working on Data Science and Digital Marketing projects.<br><br>👯 
 
 
